@@ -2,5 +2,5 @@ Praetoris is a Valheim modpack designed for an experienced player that wants to 
 
 New Game Mechanics
 There are a few new game mechanics you'll need to learn in Praetoris, they include:
-1 - How to farm EpicLoot materials and enchant gear?
-2 - What are the new monster modifier icons?
+1. How to farm EpicLoot materials and enchant gear?
+1. What are the new monster modifier icons?
